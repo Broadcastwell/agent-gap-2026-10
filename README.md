@@ -2,7 +2,7 @@
 
 Broadcastwell's separate dated study of 70 vendors, three buyer tasks and one agent. All 210 primary sessions and all 30 preselected repeats are recorded. 159 of 209 scored primary sessions pass. One of 210 primary sessions, Pipedrive S2, has unknown EUR evidence and is unscored. The same rule leaves Pipedrive repeats S1 and S2 unscored. Found, Correct and Reached triplets agree in 27 of 28 evaluable repeat pairs among all 30 pairs. 2 pairs include unknown scores and cannot be counted as agreement or disagreement.
 
-Does AI name your company when buyers ask? [Check my company, free](https://app.broadcastwell.com/start?utm_source=github&utm_medium=social&utm_campaign=organic-dec26). We ask AI engines three questions your buyers ask. No card and no account needed.
+Does AI name your company when buyers ask? [Check my company, free](https://app.broadcastwell.com/start?utm_source=github&utm_medium=social&utm_campaign=organic-dec26). We ask AI engines three questions your buyers might ask, and you can change each one. No card and no account needed.
 
 The agent is ChatGPT Work with Cloud browser. Incremental study spend was $0 using the existing signed-in seat. The selection is the five most-named vendors in each of the 14 categories in Absence Index release 2026-09. Ties use vendor-domain cited count and then alphabetical order. The vendor set and repeat sample were frozen before the first session. The study is single-agent and single-run: one primary run per task, with a separately reported fixed repeat sample. Every repeat began at least two hours after its primary observed end. It does not alter any Index named or cited count.
 
